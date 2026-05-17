@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARLUX</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+ 
+<body>
+
+
+<div class="announcement">
+    <div class="announcement-wrapper">
+        <span>Free Shipping Above Rs. 3000 🚚</span>
+        <span>Flat 30% OFF 👟</span>
+        <span>Buy 1 Get 1 Free 🎁</span>
+
+        <!-- duplicate for infinite loop -->
+        <span>Free Shipping Above Rs. 3000 🚚</span>
+        <span>Flat 30% OFF 👟</span>
+        <span>Buy 1 Get 1 Free 🎁</span>
+    </div>
+</div>
+
+<header>
+
+    <div class="logo">
+        <p>MARLUX</p>
+        <!-- <img src="logo5.jpeg" alt=""> -->
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+    <nav class="menu" id="menu">
+        <a href="sale.html">Sale</a>
+        <a href="women.html">Women</a>
+        <a href="men.html">Men</a>
+        <a href="fragrance.html">Fragrance</a>
+    </nav>
+             <div class="search-box">
+
+                     <input type="text" id="searchInput" placeholder="Search products...">
+
+                      <i class="fa-solid fa-magnifying-glass"></i>
+
+              </div>
+
+            <div class="icons">
+                
+                <a href="#"><i class="fa-regular fa-user"></i></a>
+                 <a href="#"><i class="fa-regular fa-heart"></i></a>
+
+                     <!-- 🛒 CART ICON (ADD HERE) -->
+                      <a href="#">
+                         <i class="fa-solid fa-cart-shopping"></i>
+                      <span id="cart-count">0</span>
+                 </a>
+
+            </div>
+
+</header>
+
+<!-- HERO SECTION OUTSIDE HEADER -->
+<section>
+    <div class="hero">
+
+        <img class="slide active" src="img1.webp" alt="image1">
+        <img class="slide" src="img2.webp" alt="image2">
+        <img class="slide" src="img3.webp" alt="image3">
+        <img class="slide" src="img4.webp" alt="image4">
+        <img class="slide" src="img5.webp" alt="image5">
+
+        <div class="dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+
+    </div>
+
+    <h2 class="section-title">Explore Our Collections</h2>
+
+    <div class="divider">
+    <span class="line"></span>
+
+    <i class="fa-solid fa-gem"></i>
+
+    <span class="line"></span>
+    </div>
+
+
+
+    <section class="collections">
+
+    <a href="men.html" class="collection-card">
+        <img src="collection3.avif" alt="Men">
+        <div class="collection-btn">Men</div>
+    </a>
+
+    <a href="women.html" class="collection-card">
+        <img src="collection2.webp" alt="Women">
+        <div class="collection-btn">Women</div>
+    </a>
+
+    <a href="fragrance.html" class="collection-card">
+        <img src="perfume1.webp" alt="Fragrance">
+        <div class="collection-btn">Fragrance</div>
+    </a>
+
+    </section class="featured-products">
+
+
+        <section class="heading">
+            <h2>We think you’ll love new arrivals</h2>
+            <a href="Women.html" class="view-all">View All</a>
+        </section>
+
+       <section class="featured-products">
+    
+            <div class="card">
+                    <span class="badge">-30%</span>
+        
+                    <img src="woman-sandal.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Elegant Heels for Women</p>
+                                    
+
+                        <p class="price">
+                            <span class="old-price">Rs: 5000</span>
+                            <span class="new-price">Rs: 4500</span>
+                        </p>
+
+                                <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+    
+
+
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal2.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Party Wear Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+    
+
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal3.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title"> Casual Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 4000</span>
+                            <span class="new-price">Rs: 3500</span>
+                        </p>
+
+                                                  <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                             <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal4.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 4500</span>
+                            <span class="new-price">Rs: 3500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+            
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal5.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3000</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+            
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal6.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 4000</span>
+                            <span class="new-price">Rs: 3300</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+            
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal7.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 3000</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+            
+        <div class="card">
+                    <span class="badge">-30%</span>
+                    <img src="woman-sandal8.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p class="product-title">Heels for Women</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+        
+ </section>
+
+
+        <section class="heading">
+            <h2>Fragrances That Define Your Style.</h2>
+            <a href="Fragrance.html" class="view-all">View All</a>
+        </section>
+
+    <section class="featured-products">
+
+                
+        <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume1.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume2.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume3.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume4.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume5.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume6.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume7.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+                    <div class="card">
+                    <span class="badge">-25%</span>
+                    <img src="perfume8.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Perfume</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+    </section>
+        
+         </section>
+
+
+        <section class="heading">
+            <h2>Men's Collection.</h2>
+            <a href="Men.html" class="view-all">View All</a>
+        </section>
+
+
+
+<section class="featured-products">
+    <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men1.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+
+            <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men2.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+ <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men3.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+             <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men4.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+
+             <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men5.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+ <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men6.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+ <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men7.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+             <div class="card">
+                    <span class="badge">-20%</span>
+                    <img src="men8.webp" class="card-image">
+
+                    <div class="card-content">
+                        <p>Formal Shoes For Men</p>
+
+                        <p class="price">
+                            <span class="old-price">Rs: 3500</span>
+                            <span class="new-price">Rs: 2500</span>
+                        </p>
+
+                                                      <!-- ⭐ RATING (ADD HERE) -->
+    <div class="rating">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+    </div>
+
+                              <button class="addtocart">Add to Cart</button>
+                </div>
+            </div>
+
+ </section>
+
+ <section class="banner">
+
+    <img src="perfume1.webp">
+    <button class="buy-btn">Buy Now</button>
+
+</section>
+   
+
+
+
+<section class="blog-section">
+
+    <div class="blog-container">
+
+        <!-- WOMEN SHOES -->
+        <div class="blog-card">
+            <img src="woman-sandal3.webp" alt="Women Shoes">
+
+            <div class="blog-content">
+                <h3>Women Sanadal Guide</h3>
+
+                <p class="short-text">
+                    Women shoes are not just fashion items but also a reflection of style and personality. 
+                    Choosing the right pair can enhance your outfit and confidence...
+                </p>
+
+                <a href="women-blog.html">Read More</a>
+            </div>
+        </div>
+
+        <!-- MEN SHOES -->
+        <div class="blog-card">
+            <img src="men1.webp" alt="Men Shoes">
+
+            <div class="blog-content">
+                <h3>Men Shoes Guide</h3>
+
+                <p class="short-text">
+                    Men shoes play an important role in both formal and casual looks. 
+                    A perfect pair can improve your overall appearance and comfort...
+                </p>
+
+                <a href="men-blog.html">Read More</a>
+            </div>
+        </div>
+
+        <!-- FRAGRANCE -->
+        <div class="blog-card">
+            <img src="perfume1.webp" alt="Fragrance">
+
+            <div class="blog-content">
+                <h3>Fragrance Guide</h3>
+
+                <p class="short-text">
+                    Fragrance is a powerful element of personality and style. 
+                    It creates first impression and long lasting memory for others...
+                </p>
+
+                <a href="fragrance-blog.html">Read More</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- ABOUT -->
+        <div class="footer-box">
+            <h3>About Us</h3>
+            <p>
+                We provide high quality fashion products including shoes, perfumes and accessories.  
+                Our goal is to bring latest trends at affordable prices.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Fragrance</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+        <div class="footer-box">
+            <h3>Customer Service</h3>
+            <a href="contact.html">Contact Us</a>
+            <a href="return-policy.html">Returns Policy</a>
+            <a href="shipping-info.html">Shipping Info</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <div class="social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Marlux. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+
+
+<script src="Script.js"></script> 
+</body>
+</html>

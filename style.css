@@ -9,12 +9,12 @@ html {
     scroll-behavior: smooth;
 }
 
-.announcement {
+/* .announcement {
     background: black;
     color: white;
     overflow: hidden;
     white-space: nowrap;
-}
+} */
 
 .announcement-wrapper {
     display: inline-block;
